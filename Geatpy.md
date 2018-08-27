@@ -1,9 +1,9 @@
 # **Geatpy**
 The Genetic and Evolutionary Algorithm Toolbox for Python
 
-![Travis](https://www.travis-ci.org/geatpy-dev/geatpy.svg?branch=master)
+![Travis](https://travis-ci.org/geatpy-dev/geatpy.svg?branch=master)
 ![Python](https://img.shields.io/badge/python->=3.5-green.svg)
-![Pypi](https://img.shields.io/badge/pypi-1.0.2-blue.svg)
+![Pypi](https://img.shields.io/badge/pypi-1.0.4-blue.svg)
 
 ## Introduction
 * **Website (including documentation)**: http://www.geatpy.com (repairing)
@@ -83,8 +83,9 @@ You can use **Geatpy** mainly in two ways:
     ranges = np.vstack([np.zeros((1,6)), np.ones((1,6))]) # define the ranges of variables in DTLZ1
     borders = np.vstack([np.ones((1,6)), np.ones((1,6))]) # define the borders of variables in DTLZ1
     precisions = [4] * 30 # define the precision of variables in DTLZ1
+    FieldDR = ga.crtfld(ranges, borders, precisions) # create the FieldDR
     """=======================use sga2_templet to find the Pareto front==================="""
-    [ObjV, NDSet, NDSetObjV, times] = ga.nsga2_templet(AIM_M, 'aimfuc',None, None, ranges, borders, precisions, maxormin = 1, MAXGEN = 1000, MAXSIZE = 2000, NIND = 50, SUBPOP = 1, GGAP = 1, selectStyle = 'tour', recombinStyle = 'xovdprs', recopt = 0.9, pm = None, drawing = 1)
+    [ObjV, NDSet, NDSetObjV, times] = ga.nsga2_templet(AIM_M, 'aimfuc',None, None, FieldDR, problem = 'R', maxormin = 1, MAXGEN = 1000, MAXSIZE = 2000, NIND = 50, SUBPOP = 1, GGAP = 1, selectStyle = 'tour', recombinStyle = 'xovdprs', recopt = 0.9, pm = None, drawing = 1)
 
 The partial of the result is:
 

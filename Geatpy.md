@@ -34,11 +34,11 @@ or
 
     pip install <filename>.whl
 
-**Attention**: Geatpy requires numpy>=1.10.0 and matplotlib>=1.5.1, the installation program won't help you install them so that you have to install both of them by yourselves.
+**Attention**: Geatpy requires numpy>=1.10.0 and matplotlib>=1.5.1, the installation program will help you install them automatically. But if something wrong happened unfortunately, please install them by yourselves.
 
 ## Versions
 
-**Geatpy** must run under **Python**3.5, 3.6 or 3.7 in x32 or x64 in **Windows** systems.
+**Geatpy** must run under **Python**3.5, 3.6 or 3.7 in **Windows** x32 or x64 systems.
 
 The version of **Geatpy** on github is the latest version suitable for **Python** >= 3.5
 

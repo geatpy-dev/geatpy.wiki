@@ -6,7 +6,7 @@ The Genetic and Evolutionary Algorithm Toolbox for Python
 ![Pypi](https://img.shields.io/badge/pypi-1.0.4-blue.svg)
 
 ## Introduction
-* **Website (including documentation)**: http://www.geatpy.com (repairing)
+* **Website (including documentation)**: http://www.geatpy.com (almost ready)
 * **Pypi page** : https://pypi.org/project/geatpy/
 * **Contact us**: https://www.geatpy.com/supports
 * **Source**: https://github.com/geatpy-dev/geatpy
@@ -34,11 +34,11 @@ or
 
     pip install <filename>.whl
 
-**Attention**: Geatpy requires numpy>=1.10.0 and matplotlib>=1.5.1, the installation program will help you install them automatically. But if something wrong happened unfortunately, please install them by yourselves.
+**Attention**: Geatpy requires numpy>=1.10.0 and matplotlib>=1.5.1, the installation program won't help you install them so that you have to install both of them by yourselves.
 
 ## Versions
 
-**Geatpy** must run under **Python**3.5, 3.6 or 3.7 in **Windows** x32 or x64 systems.
+**Geatpy** must run under **Python**3.5, 3.6 or 3.7 in x32 or x64 in **Windows** systems.
 
 The version of **Geatpy** on github is the latest version suitable for **Python** >= 3.5
 
@@ -78,19 +78,19 @@ You can use **Geatpy** mainly in two ways:
     import geatpy as ga # import geatpy
     
     AIM_M = __import__('aimfuc') # get the address of objective function
+    AIM_F = 'DTLZ1' # You can set DTL1,2,3 or 4
     
     """==================================variables setting================================"""
-    ranges = np.vstack([np.zeros((1,6)), np.ones((1,6))]) # define the ranges of variables in DTLZ1
-    borders = np.vstack([np.ones((1,6)), np.ones((1,6))]) # define the borders of variables in DTLZ1
-    precisions = [4] * 30 # define the precision of variables in DTLZ1
-    FieldDR = ga.crtfld(ranges, borders, precisions) # create the FieldDR
+    ranges = np.vstack([np.zeros((1,7)), np.ones((1,7))]) # define the ranges of variables in DTLZ1
+    borders = np.vstack([np.ones((1,7)), np.ones((1,7))]) # define the borders of variables in DTLZ1
+    FieldDR = ga.crtfld(ranges, borders) # create the FieldDR
     """=======================use sga2_templet to find the Pareto front==================="""
-    [ObjV, NDSet, NDSetObjV, times] = ga.nsga2_templet(AIM_M, 'aimfuc',None, None, FieldDR, problem = 'R', maxormin = 1, MAXGEN = 1000, MAXSIZE = 2000, NIND = 50, SUBPOP = 1, GGAP = 1, selectStyle = 'tour', recombinStyle = 'xovdprs', recopt = 0.9, pm = None, drawing = 1)
+    [ObjV, NDSet, NDSetObjV, times] = ga.nsga2_templet(AIM_M, AIM_F, None, None, FieldDR, problem = 'R', maxormin = 1, MAXGEN = 1000, MAXSIZE = 2000, NIND = 50, SUBPOP = 1, GGAP = 1, selectStyle = 'tour', recombinStyle = 'xovdprs', recopt = 0.9, pm = None, distribute = False, drawing = 2)
 
 The partial of the result is:
 
-![image](https://github.com/geatpy-dev/geatpy/blob/master/geatpy/demo/DTLZ_demo3/Pareto%20Front.png)
+![image](https://github.com/geatpy-dev/geatpy/blob/master/geatpy/demo/DTLZ_demo/Pareto%20Front.png)
 
-To get more tutorials, please link to http://www.geatpy.com
+To get more tutorials, please link to http://www.geatpy.com (almost ready)
 
 There are more demos in **Geatpy**'s source. Including ZDT1/2/3/4/6、 DTLZ1/2/3/4、single-objective examples、discrete problem solving and so forth.

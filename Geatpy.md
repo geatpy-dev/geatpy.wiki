@@ -3,7 +3,7 @@ The Genetic and Evolutionary Algorithm Toolbox for Python
 
 ![Travis](https://travis-ci.org/geatpy-dev/geatpy.svg?branch=master)
 ![Python](https://img.shields.io/badge/python->=3.5-green.svg)
-![Pypi](https://img.shields.io/badge/pypi-1.1.0-blue.svg)
+![Pypi](https://img.shields.io/badge/pypi-1.1.2-blue.svg)
 
 ## Introduction
 * **Website (including documentation)**: http://www.geatpy.com
@@ -48,11 +48,9 @@ You can also **update** Geatpy by executing the command:
 
     pip install --upgrade geatpy
 
-Run this command in Python to see your **geatpy** version:
+If something wrong happened, such as decoding error about 'utf8' of pip, run this command instead or execute it as an administrator:
 
-    import geatpy
-    
-    print(geatpy.__version__)
+    pip install --user --upgrade geatpy
 
 Quick start
 -----------

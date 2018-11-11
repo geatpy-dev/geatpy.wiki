@@ -3,11 +3,11 @@ The Genetic and Evolutionary Algorithm Toolbox for Python
 
 ![Travis](https://travis-ci.org/geatpy-dev/geatpy.svg?branch=master)
 ![Python](https://img.shields.io/badge/python->=3.5-green.svg)
-![Pypi](https://img.shields.io/badge/pypi-1.1.3-blue.svg)
+![Pypi](https://img.shields.io/badge/pypi-1.1.4-blue.svg)
 
 ## Introduction
 * **Website (including documentation)**: http://www.geatpy.com
-* **Tutorial pdf**: https://github.com/geatpy-dev/geatpy/tree/master/geatpy/doc/tutorial
+* **Tutorial pdf**: https://github.com/geatpy-dev/geatpy/tree/master/geatpy/doc/Geatpy-tutorials
 * **Demo** : https://github.com/geatpy-dev/geatpy/tree/master/geatpy/demo
 * **Pypi page** : https://pypi.org/project/geatpy/
 * **Contact us**: http://www.geatpy.com/support
@@ -24,7 +24,7 @@ It provides:
 It can work faster with numpy+mkl. If you want to speed your projects, please install numpy+mkl.
 
 ## Installation
-1.Via pip:
+1.Installing online:
 
     pip install geatpy
 

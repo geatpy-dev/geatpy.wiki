@@ -3,7 +3,7 @@ The Genetic and Evolutionary Algorithm Toolbox for Python
 
 ![Travis](https://travis-ci.org/geatpy-dev/geatpy.svg?branch=master)
 ![Python](https://img.shields.io/badge/python->=3.5-green.svg)
-![Pypi](https://img.shields.io/badge/pypi-1.1.4-blue.svg)
+![Pypi](https://img.shields.io/badge/pypi-1.1.5-blue.svg)
 
 ## Introduction
 * **Website (including documentation)**: http://www.geatpy.com
@@ -57,7 +57,7 @@ Quick start
 
 You can use **Geatpy** mainly in two ways:
 
-1. Create a script, write all the codes on it and run. It's the easiest way, but it needs much too codes and is not good for reuse. To get some examples, please link to http://www.geatpy.com/tutorials.
+1. Create a script, write all the codes on it and run. It's the easiest way, but it needs much too codes and is not good for reuse. To get some examples, please link to https://github.com/geatpy-dev/geatpy/tree/master/geatpy/demo.
 
 2. Using templets and functional interfaces. **For example**, we try to find the pareto front of **DTLZ1**, do as the following:
 

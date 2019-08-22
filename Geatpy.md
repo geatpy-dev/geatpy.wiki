@@ -4,7 +4,7 @@ The Genetic and Evolutionary Algorithm Toolbox for Python
 ![Travis](https://travis-ci.org/geatpy-dev/geatpy.svg?branch=master)
 [![Download](https://img.shields.io/pypi/dm/geatpy.svg)](https://pypi.python.org/pypi/geatpy)
 ![Python](https://img.shields.io/badge/python->=3.5-green.svg)
-![Pypi](https://img.shields.io/badge/pypi-2.2.0-blue.svg)
+![Pypi](https://img.shields.io/badge/pypi-2.2.1-blue.svg)
 
 ## Introduction
 * **Website (including documentation)**: http://www.geatpy.com
@@ -21,11 +21,11 @@ Geatpy provides:
 
 * a great many of **evolutionary operators**, so that you can deal with **single or multi-objective optimization** problems.
 
-## New features of Geatpy 2.2.0
+## New features of Geatpy 2.2.1
 
-* Add **\<PsyPopulation\> class** and some algorithm templets to support **polysomy population**, which allows to have more than one chromosome in each individual.
+* Rebuilt the cores to improve the performance of single and multiple objective optimization.
 
-* Support evoluating with hybrid encodings.
+* Rebuilt the crossovers to support polysomy.
 
 ## Installation
 1.Installing online:
@@ -56,7 +56,7 @@ You can also **update** Geatpy by executing the command:
 
 If something wrong happened, such as decoding error about 'utf8' of pip, run this command instead or execute it as an administrator:
 
-    pip install --user --upgrade geatpy
+    pip install --upgrade --user geatpy
 
 Quick start
 -----------

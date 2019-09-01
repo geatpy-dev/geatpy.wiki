@@ -1,10 +1,11 @@
 # **Geatpy2** 
-The Genetic and Evolutionary Algorithm Toolbox for Python
+The Genetic and Evolutionary Algorithm Toolbox for Python with high performance.
 
 ![Travis](https://travis-ci.org/geatpy-dev/geatpy.svg?branch=master)
-[![Download](https://img.shields.io/pypi/dm/geatpy.svg)](https://pypi.python.org/pypi/geatpy)
+[![Package Status](https://img.shields.io/pypi/status/geatpy.svg)](https://pypi.org/project/geatpy/)
+[![License](https://img.shields.io/pypi/l/geatpy.svg)](https://github.com/geatpy-dev/geatpy/blob/master/LICENSE)
 ![Python](https://img.shields.io/badge/python->=3.5-green.svg)
-![Pypi](https://img.shields.io/badge/pypi-2.2.1-blue.svg)
+![Pypi](https://img.shields.io/badge/pypi-2.2.2-blue.svg)
 
 ## Introduction
 * **Website (including documentation)**: http://www.geatpy.com
@@ -21,11 +22,13 @@ Geatpy provides:
 
 * a great many of **evolutionary operators**, so that you can deal with **single or multi-objective optimization** problems.
 
-## New features of Geatpy 2.2.1
+## New features of Geatpy 2.2.2
 
-* Rebuilt the cores to improve the performance of single and multiple objective optimization.
+* Add oop operator classes to call the recombination and mutation functions in the core.
 
-* Rebuilt the crossovers to support polysomy.
+* Renew all algorithm templates to use these oop operator classes instead of using functions of the core directly.
+
+* Support T_ENS for the many-objective nondominant sort.
 
 ## Installation
 1.Installing online:
@@ -90,7 +93,7 @@ For solving a multi-objective optimization problem, you can use **Geatpy** mainl
             g = np.array([100 * (self.Dim - self.M + 1 + np.sum(((XM - 0.5)**2 - np.cos(20 * np.pi * (XM - 0.5))), 1))]).T
             ones_metrix = np.ones((Vars.shape[0], 1))
             pop.ObjV = 0.5 * np.fliplr(np.cumprod(np.hstack([ones_metrix, Vars[:,:self.M-1]]), 1)) * np.hstack([ones_metrix, 1 - Vars[:, range(self.M - 2, -1, -1)]]) * np.tile(1 + g, (1, self.M))
-        def calBest(self): # Calculate the global optimal solution here.
+        def calBest(self): # Calculate the theoretic global optimal solution here.
             uniformPoint, ans = ea.crtup(self.M, 10000) # create 10000 uniform points.
             realBestObjV = uniformPoint / 2
             return realBestObjV
@@ -175,16 +178,16 @@ For solving another problem: **Ackley-30D**, which has only one object and 30 de
     """=========================Instantiate your problem=========================="""
     problem = Ackley(30) # Instantiate MyProblem class.
     """===============================Population set=============================="""
-    Encoding = 'RI'            # Encoding type.
-    NIND = 20                  # Set the number of individuals.
+    Encoding = 'RI'                # Encoding type.
+    NIND = 20                      # Set the number of individuals.
     Field = ea.crtfld(Encoding, problem.varTypes, problem.ranges, problem.borders) # Create the field descriptor.
     population = ea.Population(Encoding, Field, NIND) # Instantiate Population class(Just instantiate, not initialize the population yet.)
     """================================Algorithm set==============================="""
     myAlgorithm = ea.soea_DE_rand_1_bin_templet(problem, population) # Instantiate a algorithm class.
-    myAlgorithm.MAXGEN = 1000 # Set the max times of iteration.
-    myAlgorithm.F = 0.5 # Set the F of DE
-    myAlgorithm.pc = 0.2 # Set the Cr of DE (Here it is marked as pc)
-    myAlgorithm.drawing = 1 # # 1 means draw the figure of the result
+    myAlgorithm.MAXGEN = 1000      # Set the max times of iteration.
+    myAlgorithm.mutOper.F = 0.5    # Set the F of DE
+    myAlgorithm.recOper.XOVR = 0.2 # Set the Cr of DE (Here it is marked as XOVR)
+    myAlgorithm.drawing = 1 # 1 means draw the figure of the result
     """===============================Start evolution=============================="""
     [population, obj_trace, var_trace] = myAlgorithm.run() # Run the algorithm templet.
     """=============================Analyze the result============================="""
@@ -207,4 +210,4 @@ The best generation is: 1000
 
 The number of evolution is: 20000
 
-To get more tutorials, please link to http://www.geatpy.com (Website is maintaining, please visit later!).
+To get more tutorials, please link to http://www.geatpy.com.

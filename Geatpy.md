@@ -72,6 +72,7 @@ For solving a multi-objective optimization problem, you can use **Geatpy** mainl
 
 1.Write down the aim function and some relevant settings in a derivative class named **MyProblem**, which is inherited from **Problem** class:
 
+```python
     """MyProblem.py"""
     import numpy as np
     import geatpy as ea
@@ -97,9 +98,11 @@ For solving a multi-objective optimization problem, you can use **Geatpy** mainl
             uniformPoint, ans = ea.crtup(self.M, 10000) # create 10000 uniform points.
             realBestObjV = uniformPoint / 2
             return realBestObjV
+```
 
 2.Instantiate **MyProblem** class and a derivative class inherited from **Algorithm** class in a Python script file "main.py" then execute it. **For example**, trying to find the pareto front of **DTLZ1**, do as the following:
 
+```python
     """main.py"""
     import geatpy as ea # Import geatpy
     from MyProblem import MyProblem # Import MyProblem class
@@ -127,6 +130,7 @@ For solving a multi-objective optimization problem, you can use **Geatpy** mainl
     print('IGD: ',IGD)
     print('HV: ', HV)
     print('Space: ', Space)
+```
 
 Run the "main.py" and the result is:
 
@@ -146,6 +150,7 @@ For solving another problem: **Ackley-30D**, which has only one object and 30 de
 
 1.Write the aim function in "MyProblem.py".
 
+```python
     import numpy as np
     import geatpy as ea
     class Ackley(ea.Problem): # Inherited from Problem class.
@@ -169,9 +174,11 @@ For solving another problem: **Ackley-30D**, which has only one object and 30 de
         def calBest(self): # Calculate the global optimal solution here.
             realBestObjV = np.array([[0]])
             return realBestObjV
+```
 
 2.Write "main.py" to execute the algorithm templet to solve the problem.
 
+```python
     import geatpy as ea # import geatpy
     import numpy as np
     from MyProblem import Ackley
@@ -197,6 +204,7 @@ For solving another problem: **Ackley-30D**, which has only one object and 30 de
     print('Effective iteration times: %s'%(obj_trace.shape[0]))
     print('The best generation is: %s'%(best_gen + 1))
     print('The number of evolution is: %s'%(myAlgorithm.evalsNum))
+```
 
 The result is:
 

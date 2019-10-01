@@ -5,7 +5,7 @@ The Genetic and Evolutionary Algorithm Toolbox for Python with high performance.
 [![Package Status](https://img.shields.io/pypi/status/geatpy.svg)](https://pypi.org/project/geatpy/)
 [![License](https://img.shields.io/pypi/l/geatpy.svg)](https://github.com/geatpy-dev/geatpy/blob/master/LICENSE)
 ![Python](https://img.shields.io/badge/python->=3.5-green.svg)
-![Pypi](https://img.shields.io/badge/pypi-2.2.2-blue.svg)
+![Pypi](https://img.shields.io/badge/pypi-2.2.3-blue.svg)
 
 ## Introduction
 * **Website (including documentation)**: http://www.geatpy.com
@@ -20,15 +20,15 @@ Geatpy provides:
 
 * global optimization capabilities in **Python** using genetic and other evolutionary algorithms to solve problems unsuitable for traditional optimization approaches.
 
-* a great many of **evolutionary operators**, so that you can deal with **single or multi-objective optimization** problems.
+* a great many of **evolutionary operators**, so that you can deal with **single, multiple and many objective optimization** problems.
 
-## New features of Geatpy 2.2.2
+## Improvement of Geatpy 2.2.3
 
-* Add oop operator classes to call the recombination and mutation functions in the core.
+* Improve the performance of crtpp and ranking.
 
-* Renew all algorithm templates to use these oop operator classes instead of using functions of the core directly.
+* Rebuild the core of NSGA-II, NSGA-III and RVEA to get higher performances.
 
-* Support T_ENS for the many-objective nondominant sort.
+* Add new multi-objective optimization test problem: TNK.
 
 ## Installation
 1.Installing online:

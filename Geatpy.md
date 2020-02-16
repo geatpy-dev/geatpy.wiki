@@ -3,9 +3,10 @@ The Genetic and Evolutionary Algorithm Toolbox for Python with high performance.
 
 ![Travis](https://travis-ci.org/geatpy-dev/geatpy.svg?branch=master)
 [![Package Status](https://img.shields.io/pypi/status/geatpy.svg)](https://pypi.org/project/geatpy/)
-[![License](https://img.shields.io/pypi/l/geatpy.svg)](https://github.com/geatpy-dev/geatpy/blob/master/LICENSE)
 ![Python](https://img.shields.io/badge/python->=3.5-green.svg)
-![Pypi](https://img.shields.io/badge/pypi-2.3.0-blue.svg)
+![Pypi](https://img.shields.io/badge/pypi-2.4.0-blue.svg)
+[![Download](https://img.shields.io/pypi/dm/geatpy.svg)](https://pypi.python.org/pypi/geatpy)
+[![License](https://img.shields.io/pypi/l/geatpy.svg)](https://github.com/geatpy-dev/geatpy/blob/master/LICENSE)
 
 ## Introduction
 * **Website (including documentation)**: http://www.geatpy.com
@@ -16,25 +17,37 @@ The Genetic and Evolutionary Algorithm Toolbox for Python with high performance.
 * **Notice**: http://geatpy.com/index.php/notice/
 * **FAQ**: http://geatpy.com/index.php/faq/
 
-Geatpy provides:
+The features of Geatpy:
 
-* global optimization capabilities in **Python** using genetic and other evolutionary algorithms to solve problems unsuitable for traditional optimization approaches.
+* Capability of solving single-objective, multi-objectives, many-objectives and combinatorial optimization problems fast.
 
-* a great many of **evolutionary operators**, so that you can deal with **single, multiple and many objective optimization** problems.
+* A huge number of operators with high performance of evolutionary algorithms (selection, recombination, mutation, migration...).
 
-## Improvement of Geatpy 2.3.0
+* Support numerous encodings for the chromosome of the population.
 
-* Standardized the concept of the mutation probability of all mutation operators.
+* Many evolutionary algorithm templates, including GA, DE, ES for single/multi-objective(s) evolution.
 
-* Rebuilt the core of mutbga, mutde and mutgau.
+* Multiple population evolution.
 
-* Added new multi-objective optimization test problem: CF1 and CF2.
+* Support polysomy evolution.
 
-* Added a new evolutionary termination control method.
+* Parallelization and distribution of evaluations.
 
-* Added a new demo of EA-SVM.
+* Testbeds containing most common benchmarks functions.
 
-* Improved plotting function.
+* Support tracking analysis of the evolution iteration.
+
+* Many evaluation metrics of algorithms.
+
+## Improvement of Geatpy 2.4.0
+
+* Improved the performance of the cores: 'xovexp' and 'otos'.
+
+* Better support for importing prior knowledge.
+
+* Supported multi-population.
+
+* Added two new cores: 'migrate' and 'mselecting' for multi-population evolution.
 
 ## Installation
 1.Installing online:

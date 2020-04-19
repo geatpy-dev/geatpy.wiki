@@ -4,7 +4,7 @@ The Genetic and Evolutionary Algorithm Toolbox for Python with high performance.
 ![Travis](https://travis-ci.org/geatpy-dev/geatpy.svg?branch=master)
 [![Package Status](https://img.shields.io/pypi/status/geatpy.svg)](https://pypi.org/project/geatpy/)
 ![Python](https://img.shields.io/badge/python->=3.5-green.svg)
-![Pypi](https://img.shields.io/badge/pypi-2.4.0-blue.svg)
+![Pypi](https://img.shields.io/badge/pypi-2.5.0-blue.svg)
 [![Download](https://img.shields.io/pypi/dm/geatpy.svg)](https://pypi.python.org/pypi/geatpy)
 [![License](https://img.shields.io/pypi/l/geatpy.svg)](https://github.com/geatpy-dev/geatpy/blob/master/LICENSE)
 
@@ -39,15 +39,13 @@ The features of Geatpy:
 
 * Many evaluation metrics of algorithms.
 
-## Improvement of Geatpy 2.4.0
+## Improvement of Geatpy 2.5.0
 
-* Improved the performance of the cores: 'xovexp' and 'otos'.
+* A revolutionary refactoring of the kernel, with huge performance improvements.
 
-* Better support for importing prior knowledge.
+* The operators in the core are running on a self-developed matrix library at a higher speed, which also supports parallel computation on CPU.
 
-* Supported multi-population.
-
-* Added two new cores: 'migrate' and 'mselecting' for multi-population evolution.
+* A better EA framework with higher performance.
 
 ## Installation
 1.Installing online:

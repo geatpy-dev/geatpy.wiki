@@ -47,6 +47,8 @@ The features of Geatpy:
 
 * A better EA framework with higher performance.
 
+* Add MOEA/D algorithm template.
+
 ## Installation
 1.Installing online:
 
